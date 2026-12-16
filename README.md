@@ -17,7 +17,3 @@ Small utilities, tray apps, stuff that runs in the background and doesn't get in
 
 <img src="https://github-readme-stats.vercel.app/api?username=CLLEARSKY&show_icons=true&theme=transparent&hide_border=true&hide_title=true" height="160"/>
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=CLLEARSKY&layout=compact&theme=transparent&hide_border=true&hide_title=true" height="160"/>
-
----
-
-<img src="https://raw.githubusercontent.com/CLLEARSKY/CLLEARSKY/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
