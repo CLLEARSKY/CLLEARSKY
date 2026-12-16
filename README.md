@@ -43,6 +43,6 @@ Things that run in the background and stay out of the way.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/CLLEARSKY/CLLEARSKY/output/github-contribution-grid-snake-dark.svg" alt="contribution snake" />
+<img src="https://raw.githubusercontent.com/CLLEARSKY/CLLEARSKY/output/github-contribution-grid-snake.svg" alt="contribution snake" />
 
 </div>
