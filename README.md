@@ -9,10 +9,6 @@
 </div>
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="C#" />
-  <img width="12" />
-  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt=".NET" />
-  <img width="12" />
   <img src="https://skillicons.dev/icons?i=java" height="40" alt="Java" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=rust" height="40" alt="Rust" />
@@ -20,6 +16,10 @@
   <img src="https://skillicons.dev/icons?i=c" height="40" alt="C" />
   <img width="12" />
   <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="C#" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt=".NET" />
 </div>
 
 ###
