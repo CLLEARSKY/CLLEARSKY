@@ -9,15 +9,33 @@
 </div>
 
 <div align="center">
-
-![Skills](https://skillicons.dev/icons?i=java,rust,c,cpp,cs,dotnet&perline=6)
-
+  <img src="https://skillicons.dev/icons?i=java" height="40" alt="Java" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=rust" height="40" alt="Rust" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=c" height="40" alt="C" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cpp" height="40" alt="C++" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=cs" height="40" alt="C#" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=dotnet" height="40" alt=".NET" />
 </div>
 
+###
+
 <div align="center">
-
-![Tools](https://skillicons.dev/icons?i=idea,visualstudio,vscode,git,postgres,windows&perline=6)
-
+  <img src="https://skillicons.dev/icons?i=idea" height="40" alt="IntelliJ IDEA" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=visualstudio" height="40" alt="Visual Studio" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=vscode" height="40" alt="VS Code" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=postgres" height="40" alt="PostgreSQL" />
+  <img width="12" />
+  <img src="https://skillicons.dev/icons?i=windows" height="40" alt="Windows" />
 </div>
 
 ---
